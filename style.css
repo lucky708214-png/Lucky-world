@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080812;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 45px;
+    color: #a855f7;
+    text-shadow: 0 0 15px #a855f7;
+    animation: glow 2s infinite alternate;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #ddd;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #a855f7;
+    }
+    to {
+        text-shadow: 0 0 30px #a855f7,
+                     0 0 50px #9333ea;
+    }
+}
+/* Navigation Bar */
+
+header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 25px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a855f7;
+    font-size: 30px;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a855f7;
+    text-shadow: 0 0 15px #a855f7;
+}
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.project-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#contact input,
+#contact textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin: 8px;
+}
+
+#contact button {
+    background: #a855f7;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background: #7e22ce;
+}
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Home Heading Animation */
+#home h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #a855f7;
+    }
+    to {
+        text-shadow: 0 0 30px #c084fc,
+                     0 0 50px #a855f7;
+    }
+}
+
+/* Project Hover Effect */
+.project-box {
+    transition: 0.4s;
+}
+
+.project-box:hover {
+    transform: translateY(-10px);
+    background: rgba(168, 85, 247, 0.3);
+}
+
+/* Button Animation */
+#contact button {
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    transform: scale(1.1);
+}
+/* Footer Styling */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #a855f7;
+    font-size: 25px;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #projects h2,
+    #contact h2 {
+        font-size: 25px;
+    }
+
+    .project-box {
+        width: 90%;
+    }
+
+    #contact input,
+    #contact textarea {
+        width: 90%;
+    }
+
+    footer {
+        padding: 20px;
+    }
+}
